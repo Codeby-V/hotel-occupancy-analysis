@@ -1,8 +1,7 @@
 # Hotel occupancy analysis (France)
 
 ## Business question
-Where and when do French hotels have unused capacity (rooms, spa, pool,
-restaurant) that could be offered as activities to non-guests?
+Where and when do French hotels have unused capacity that could be offered as activities to non-guests?
 
 Sub-questions:
 1. Which months and départements have the lowest hotel occupancy rates?
